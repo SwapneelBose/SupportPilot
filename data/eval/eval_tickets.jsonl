@@ -1,0 +1,2 @@
+{"id": "E1", "customer_id": "C1", "subject": "Password reset", "body": "How can I reset my password?", "true_category": "Account"}
+{"id": "E2", "customer_id": "C2", "subject": "Double charge", "body": "I got charged twice for my subscription.", "true_category": "Billing"}

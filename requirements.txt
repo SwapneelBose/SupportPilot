@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+# choose one, or both:
+openai
+google-generativeai
+
+pandas
+numpy
+scikit-learn
+
+# testing
+pytest

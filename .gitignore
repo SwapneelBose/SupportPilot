@@ -1,0 +1,69 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+*.sqlite3
+
+# ---- Virtual Environment ----
+venv/
+env/
+.venv/
+
+# ---- OS / Editor Files ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ---- Jupyter / Cache ----
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+.mypy_cache/
+.tox/
+coverage.xml
+htmlcov/
+.coverage
+.coverage.*
+
+# ---- Environment / Secrets ----
+.env
+.env.*
+*.env
+secret.json
+apikey.txt
+
+# ---- Build / Distribution ----
+build/
+dist/
+wheelhouse/
+*.whl
+
+# ---- Project Specific ----
+outputs/
+data/*.csv
+data/*.json
+# keep sample input files but ignore generated ones
+outputs/processed_tickets.csv
+outputs/*.csv
+outputs/*.json
+
+# ---- FastAPI Static Files ----
+static/
+uploads/
+
+# ---- IDE project structure ----
+*.iml
+*.ipr
+*.iws
+
+# ---- Backup files ----
+*~
+*.bak
+*.tmp
